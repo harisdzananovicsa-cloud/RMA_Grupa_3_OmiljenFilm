@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">OmiljenFilm</string>
+    <string name="pocetni_naslov">OmiljenFilm</string>
+    <string name="pocetni_opis">Sačuvaj, ocijeni i organizuj svoje omiljene filmove na jednom mjestu.</string>
+    <string name="dugme_zapocni">Započni</string>
+    <string name="glavni_naslov">Moja lista</string>
+    <string name="glavni_placeholder">Ovdje dolazi lista</string>
+    <string name="dugme_nazad">Nazad</string>
+    <string name="logo_opis">Logo aplikacije OmiljenFilm</string>
+</resources>
